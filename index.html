@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Sravanth Pasupuleti, aspiring software developer." />
+  <title>Sravanth Pasupuleti | Software Developer</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="logo" href="#home">Sravanth<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">ASPIRING SOFTWARE DEVELOPER</p>
+        <h1>Hi, I'm <span>Sravanth</span>.</h1>
+        <h2>I build backend applications with Java.</h2>
+        <p class="intro">A Computer Science graduate interested in building reliable applications using Java, Spring Boot, REST APIs and databases. Currently exploring microservices and cloud technologies.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">View my work</a>
+          <a class="button secondary" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="avatar">SP</div>
+        <p class="card-name">Sravanth Pasupuleti</p>
+        <p class="card-role">Java • Spring Boot • Backend</p>
+        <div class="availability"><span></span> Open to developer opportunities</div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <p class="eyebrow">GET TO KNOW ME</p>
+      <h2 class="section-title">About me</h2>
+      <p class="section-copy">I am a B.Tech Computer Science graduate from Sir C V Raman College. I enjoy learning how software systems work and turning ideas into practical applications. My main focus is backend development with Java and the Spring ecosystem. I am also learning Docker, AWS and microservices architecture.</p>
+      <div class="education">
+        <div><span class="detail-label">Education</span><strong>B.Tech — Computer Science & Engineering</strong><span>Sir C V Raman College</span></div>
+        <div><span class="detail-label">Training</span><strong>Java Development Trainee</strong><span>Prostack Academy · Bengaluru</span></div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="skills">
+      <div class="container">
+        <p class="eyebrow">WHAT I WORK WITH</p>
+        <h2 class="section-title">Technical skills</h2>
+        <div class="skill-grid">
+          <article class="skill-card"><h3>Backend</h3><p>Java, Spring Boot, Spring Data JPA, Hibernate, REST APIs, Microservices</p></article>
+          <article class="skill-card"><h3>Databases</h3><p>MySQL, MongoDB, SQL</p></article>
+          <article class="skill-card"><h3>Frontend</h3><p>HTML, CSS, JavaScript</p></article>
+          <article class="skill-card"><h3>Tools & Cloud</h3><p>Git, GitHub, Postman, Docker, AWS fundamentals, Linux</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <p class="eyebrow">SOME THINGS I'VE BUILT</p>
+      <h2 class="section-title">Projects</h2>
+      <div class="project-grid">
+        <article class="project-card">
+          <span class="project-number">01</span>
+          <h3>Pet Manager System</h3>
+          <p>A backend application for managing pet and owner information, with REST APIs, validation and centralized exception handling.</p>
+          <div class="tags"><span>Java</span><span>Spring Boot</span><span>MySQL</span><span>JPA</span></div>
+        </article>
+        <article class="project-card">
+          <span class="project-number">02</span>
+          <h3>Pet Manager Microservices</h3>
+          <p>A microservices-based version of the pet management application, exploring service communication, service discovery, messaging and resilience.</p>
+          <div class="tags"><span>Spring Cloud</span><span>OpenFeign</span><span>Kafka</span><span>Docker</span></div>
+        </article>
+        <article class="project-card">
+          <span class="project-number">03</span>
+          <h3>Hotel Booking Application</h3>
+          <p>A web application project for hotel booking, developed with backend APIs and database integration.</p>
+          <div class="tags"><span>Spring Boot</span><span>React</span><span>MySQL</span><span>JPA</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-inner">
+        <div>
+          <p class="eyebrow">LET'S CONNECT</p>
+          <h2 class="section-title">Have an opportunity?</h2>
+          <p class="section-copy">I'm interested in entry-level software developer and Java developer opportunities. Feel free to connect with me.</p>
+        </div>
+        <div class="contact-links">
+          <!-- Replace the example email and GitHub URL with your own details. -->
+          <a href="mailto:your-email@example.com">your-email@example.com</a>
+          <a href="https://github.com/sravanthpasupuleti" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Sravanth Pasupuleti. Built with HTML, CSS & JavaScript.</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
